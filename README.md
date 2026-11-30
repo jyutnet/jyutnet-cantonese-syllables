@@ -32,7 +32,7 @@
 
 為支持粵音研究，錄音檔案以開源形式釋出，惟提供者並不對所提供內容之準確性、可靠性作任何保證。
 
-錄音檔案採用 CC BY-SA 4.0 授權，並以「粵音資料集叢」作姓名標示。詳情請參閱 [https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW](https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW)。
+`sound/kt` 目錄內的檔案採用 CC BY 4.0 授權，並以「粵音資料集叢」作姓名標示。詳情請參閱 [https://creativecommons.org/licenses/by/4.0/deed.en](https://creativecommons.org/licenses/by/4.0/deed.en)。
 
 ## 問題
 
